@@ -1,0 +1,49 @@
+---
+output: github_document
+---
+
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+    collapse = TRUE,
+    comment = "#>",
+    fig.path = "man/figures/README-",
+    out.width = "100%"
+)
+```
+
+# coAnchor
+
+<!-- badges: start -->
+[![GitHub issues](https://img.shields.io/github/issues/ajank/coAnchor)](https://github.com/ajank/coAnchor/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/ajank/coAnchor)](https://github.com/ajank/coAnchor/pulls)
+<!-- badges: end -->
+
+The goal of `coAnchor` is to quantify the co-accessibility of regions forming chromatin loops, using single-cell ATAC-seq data. For a given loop, read counts from the two anchors and the rest of the genome are modeled as a generalized Dirichlet-multinomial distribution, whose latent category probabilities represent chromatin accessibilities and accommodate both positive and negative correlation between the two anchors. The package includes functions to fit these distributions and generalized linear models, plot the results, and estimate correlations between anchor accessibilities.
+
+## Installation instructions
+
+Get the latest stable `R` release from [CRAN](http://cran.r-project.org/). Then install `coAnchor` along with the required [Bioconductor](http://bioconductor.org/) packages using the following code:
+
+```{r 'install', eval = FALSE}
+if (!requireNamespace("BiocManager", quietly = TRUE)) {
+    install.packages("BiocManager")
+}
+
+BiocManager::install("ajank/coAnchor")
+```
+
+## Citation
+
+Below is the citation output from using `citation('coAnchor')` in R.
+
+```{r 'citation', eval = requireNamespace('coAnchor')}
+print(citation('coAnchor'), bibtex = TRUE)
+```
+
+The development of `coAnchor` was only made possible thanks to many other R package authors. In particular, consider citing `r BiocStyle::CRANpkg('MGLM')`.
+
+## Code of Conduct
+
+Please note that the `coAnchor` project is released with a [Contributor Code of Conduct](http://bioconductor.org/about/code-of-conduct/). By contributing to this project, you agree to abide by its terms.
