@@ -1,0 +1,23 @@
+Package: coAnchor
+Title: Co-accessibility and Correlation of Chromatin Loop Anchors
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Magdalena", "Czapiewska", role = c("aut"),
+        comment = c(ORCID = "0009-0004-3265-1614")),
+    person("Aleksander", "Jankowski", role = c("aut", "cre"),
+        email = "aleksander.jankowski@uw.edu.pl",
+        comment = c(ORCID = "0000-0002-2212-6224")))
+Description: Quantifies the co-accessibility of regions forming chromatin
+    loops, using single-cell ATAC-seq data. For a given loop, read counts
+    from the two anchors and the rest of the genome are modeled as a
+    generalized Dirichlet-multinomial distribution, whose latent category
+    probabilities represent chromatin accessibilities and accommodate both
+    positive and negative correlation between the two anchors. Includes
+    functions to fit these distributions and generalized linear models, plot
+    the results, and estimate correlations between anchor accessibilities.
+License: Artistic-2.0
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+URL: https://github.com/ajank/coAnchor
+BugReports: https://github.com/ajank/coAnchor/issues
